@@ -1,0 +1,5 @@
+print(6 and 5)
+print("" or 0)
+print(bool(0))
+print(bool(1))
+print(0 and 5 and "softwarica")
