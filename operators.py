@@ -1,4 +1,4 @@
-#arthemetic operators
+#arithmetic operators
 a=5
 b=6
 c=a+b
@@ -85,3 +85,4 @@ print("apple"<"Apple")
 print("hello my name is prem and i believe in the quote \"chances might be low but not zero\" ")
 print("hello\rprem")
 print(-5//2)
+
