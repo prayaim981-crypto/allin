@@ -1,0 +1,6 @@
+items=("apple", "banana", "orange")
+quantity=(2,3,4)
+price=(1.50, 0.75, 2.00)
+print(f"we have {items[0]} and its quantity is {quantity[0]} at Rs{price[0]} for each")
+print(f"we have {items[1]} and its quantity is {quantity[1]} at Rs{price[1]} for each")
+print(f"we have {items[2]} and its quantity is {quantity[2]} at Rs{price[2]} for each")
